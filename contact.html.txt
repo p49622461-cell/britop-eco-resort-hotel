@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact – Britop Eco Resort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>Contact Us</h2>
+<nav>
+<a href="index.html">Home</a>
+</nav>
+</header>
+
+<section class="section">
+<p><strong>Phone:</strong> 0782726432</p>
+
+<iframe
+src="https://www.google.com/maps?q=Kyegegwa%20Uganda&output=embed"
+width="100%" height="400"></iframe>
+
+</section>
+
+<footer>
+<p>We look forward to welcoming you</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256782726432">💬</a>
+</body>
+</html>

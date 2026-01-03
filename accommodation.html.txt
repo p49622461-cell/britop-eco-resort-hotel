@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Accommodation – Britop Eco Resort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>Accommodation</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="section">
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+<h3>Standard Room</h3>
+<p>Affordable, clean, comfortable</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+<h3>Executive Room</h3>
+<p>Spacious and private</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+<h3>Family / Group Stay</h3>
+<p>Ideal for families and retreats</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>Call or WhatsApp: 0782726432</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256782726432">💬</a>
+</body>
+</html>

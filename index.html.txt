@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Britop Eco Resort Hotel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Britop Eco Resort</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay">
+    <h1>Welcome to Britop Eco Resort Hotel</h1>
+    <p>Comfort • Nature • Delicious Meals • Memorable Events</p>
+  </div>
+</section>
+
+<section class="section">
+<h2>Our Services</h2>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+<h3>Accommodation</h3>
+<p>Comfortable rooms for relaxation</p>
+<a href="accommodation.html" class="btn">View Rooms</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555992336-03a23c6b7e35">
+<h3>Restaurant</h3>
+<p>Delicious African & continental meals</p>
+<a href="restaurant.html" class="btn">View Menu</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1">
+<h3>Weddings & Parties</h3>
+<p>Perfect place for celebrations</p>
+<a href="events.html" class="btn">View Events</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<h3>Conference Hall</h3>
+<p>Professional meetings & workshops</p>
+<a href="conference.html" class="btn">View Hall</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2025 Britop Eco Resort Hotel</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256782726432">💬</a>
+</body>
+</html>

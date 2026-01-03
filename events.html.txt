@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Events – Britop Eco Resort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>Weddings & Parties</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="section">
+<p>We provide beautiful outdoor and indoor spaces for weddings, birthdays, and private parties.</p>
+</section>
+
+<footer>
+<p>Book your event today – 0782726432</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/256782726432">💬</a>
+</body>
+</html>
